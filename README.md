@@ -19,7 +19,6 @@ Für Smartphone optimiert, ohne externe Abhängigkeiten.
 | `tools/validate.js` | Datenvalidierung (headless, für CI) |
 | `DEPLOY.md` | Deployment über Cloudflare Pages |
 | `multimeter/` | Zweite, eigenständige PWA „KFZ Multimeter Profi" (s. u.) |
-| `trainer/` | Dritte PWA „KFZ-Elektronik Trainer" – Lern-App mit Schaltungs-Engine (siehe `trainer/README.md`) |
 
 ## Zweite App: KFZ Multimeter Profi (`multimeter/`)
 
@@ -32,13 +31,6 @@ Prüfbericht und Änderungshistorie: `multimeter/REVIEW.md`.
 
 Nach Änderungen dort `APP_VERSION` in `multimeter/index.html` **und**
 `CACHE_NAME` in `multimeter/sw.js` gemeinsam erhöhen.
-
-## Dritte App: KFZ-Elektronik Trainer (`trainer/`)
-
-Lern-PWA mit Funktion/Aufbau/Fehler je Thema, datengetriebenem Schaltungslabor
-(Netzliste → Spannungen/Ströme → Stromfluss-Animation, Fehlereinbau, virtuelles
-Multimeter) und Trainingsfällen. Alle Fachwerte zentral im `FACTS`-Objekt mit Quelle.
-Tests: `node --test trainer/tools/test-engine.mjs`, Browser: `node trainer/tools/smoke.cjs`.
 
 ## Nutzung
 
